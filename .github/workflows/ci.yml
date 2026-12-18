@@ -16,5 +16,6 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: npx expo customize tsconfig.json && git checkout -- tsconfig.json
       - run: npm run typecheck
       - run: npm test
