@@ -1,0 +1,7 @@
+node_modules/
+.expo/
+mockups/
+.env
+.env*.local
+dist/
+web-build/
