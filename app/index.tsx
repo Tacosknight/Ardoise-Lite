@@ -52,12 +52,17 @@ export default function HomeScreen() {
     <Screen>
       {/* Minimal Top Header */}
       <View className="flex-row items-center justify-between px-gutter-lg pt-gutter-xl pb-gutter-lg">
-        <Image
-          source={require('../logo_titre.png')}
-          style={{ width: 131, height: 30 }}
-          resizeMode="contain"
-          accessibilityLabel="Ardoise Lite"
-        />
+        <View className="flex-row items-baseline gap-gutter-sm">
+          <Image
+            source={require('../logo_titre.png')}
+            style={{ width: 131, height: 30 }}
+            resizeMode="contain"
+            accessibilityLabel="Ardoise Lite"
+          />
+          <Text className="font-label text-label-sm text-on-surface-muted uppercase tracking-wider">
+            Lite
+          </Text>
+        </View>
 
         <IconButton
           onPress={() => router.push('/settings')}
