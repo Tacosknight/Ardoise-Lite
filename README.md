@@ -1,6 +1,14 @@
 # Ardoise Lite
 
+[![CI](https://github.com/Tacosknight/Ardoise-Lite/actions/workflows/ci.yml/badge.svg)](https://github.com/Tacosknight/Ardoise-Lite/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Tacosknight/Ardoise-Lite)](https://github.com/Tacosknight/Ardoise-Lite/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-C9A96E.svg)](./LICENSE)
+
 Application mobile open-source de partage de dépenses entre amis — **100 % locale**, sans compte, sans serveur ni publicité.
+
+## Téléchargement (Android)
+
+Téléchargez la dernière version APK prête à installer depuis la page des [Releases GitHub](https://github.com/Tacosknight/Ardoise-Lite/releases/latest).
 
 ## Fonctionnalités
 
